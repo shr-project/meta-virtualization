@@ -28,7 +28,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 inherit deploy
 
 # Not built by default - user must explicitly request via bitbake or vcontainer-native
-EXCLUDE_FROM_WORLD = "1"
+EXCLUDE_FROM_WORLD = True
 
 # No extraction tools needed - we use pre-built images
 DEPENDS = ""

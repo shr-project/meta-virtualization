@@ -9,7 +9,7 @@ HOMEPAGE = "http://criu.org"
 SECTION = "console/tools"
 LICENSE = "GPL-2.0-only"
 
-EXCLUDE_FROM_WORLD = "1"
+EXCLUDE_FROM_WORLD = True
 
 LIC_FILES_CHKSUM = "file://COPYING;md5=412de458544c1cb6a2b512cd399286e2"
 

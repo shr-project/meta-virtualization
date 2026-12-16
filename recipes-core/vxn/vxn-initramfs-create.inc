@@ -33,7 +33,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 
 inherit deploy
 
-EXCLUDE_FROM_WORLD = "1"
+EXCLUDE_FROM_WORLD = True
 DEPENDS = "squashfs-tools-native"
 
 # Default to vdkr (Docker) as the source runtime
