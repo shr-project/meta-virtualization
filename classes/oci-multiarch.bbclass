@@ -36,7 +36,7 @@
 
 inherit nopackages
 
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 # Required variables
 OCI_MULTIARCH_RECIPE ?= ""

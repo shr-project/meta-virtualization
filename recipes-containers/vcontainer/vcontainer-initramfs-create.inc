@@ -47,7 +47,7 @@ python () {
 }
 
 # Only populate native sysroot, skip target sysroot to avoid libgcc conflicts
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 # Dependencies:
 # 1. The tiny initramfs image (produces cpio.gz)

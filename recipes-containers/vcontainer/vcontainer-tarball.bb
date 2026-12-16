@@ -101,7 +101,7 @@ deltask populate_sysroot
 
 # No config site needed
 TOOLCHAIN_NEED_CONFIGSITE_CACHE = ""
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 do_populate_sdk[stamp-extra-info] = "${PACKAGE_ARCH}"
 

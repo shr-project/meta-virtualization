@@ -30,7 +30,7 @@
 SUMMARY = "Populate container registry with OCI images"
 LICENSE = "MIT"
 
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 PACKAGES = ""
 
 inherit nopackages container-registry

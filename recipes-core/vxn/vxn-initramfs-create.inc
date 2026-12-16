@@ -60,7 +60,7 @@ python () {
         d.setVarFlag('do_compile', 'mcdepends', mcdeps)
 }
 
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 # Init scripts to inject into the rootfs squashfs
 FILESEXTRAPATHS:prepend := "${THISDIR}/../../recipes-containers/vcontainer/files:"
